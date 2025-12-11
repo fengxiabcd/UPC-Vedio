@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册</title>
+    <link rel="stylesheet" href="/HTML/Login/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-container">
+            <div class="login-header">
+                <h1>UPC Video</h1>
+                <p>创建您的账户</p>
+            </div>
+            <div class="form-container">
+                <div class="login-form">
+                    <div class="input-group">
+                        <span class="input-icon"><i class="fas fa-user"></i></span>
+                        <input type="text" id="username" placeholder="用户名" required>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-icon"><i class="fas fa-lock"></i></span>
+                        <input type="password" id="password" placeholder="密码" required>
+                    </div>
+                    <div class="input-group">
+                        <span class="input-icon"><i class="fas fa-check-circle"></i></span>
+                        <input type="password" id="confirm-password" placeholder="确认密码" required>
+                    </div>
+                    <button id="register-btn" class="login-btn">注册</button>
+                    <div class="login-footer">
+                        <p>已有账户? <a href="/Login">立即登录</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="video-background">
+            <div class="overlay"></div>
+            <video autoplay muted loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-seen-from-the-heights-in-a-sunset-32809-large.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+    <div id="notification" class="notification">
+        <span id="notification-message"></span>
+        <span class="close-notification">&times;</span>
+    </div>
+    <script src="/HTML/Login/register.js"></script>
+</body>
+</html>

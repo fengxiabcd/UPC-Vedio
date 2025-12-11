@@ -1,0 +1,35 @@
+{
+    "type":"搜索",
+    "sort_method": "time/memory",
+    "search_message": "用户输入/随机刷新/今日热门"
+    "page": 1,
+}
+//返回值
+{
+    "vedio_list": [
+        {
+            "vedio_url":"../vedio/id",
+            "vedio_title":"标题",
+            "vedio_author":"作者",
+            "vedio_time":"发布时间",
+            "vedio_views":"播放量",
+            "vedio_cover":"../cover/id.jpg",
+        }
+    ]
+}
+{
+    "type":"初始化",
+}
+{
+    "user_avatar":"../avatar/id.jpg",
+    "vedio_list": [
+            {
+                "vedio_url":"../vedio/id",
+                "vedio_title":"标题",
+                "vedio_author":"作者",
+                "vedio_time":"发布时间",
+                "vedio_views":"播放量",
+                "vedio_cover":"../cover/id.jpg",
+            }
+        ]
+}

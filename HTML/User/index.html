@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户主页</title>
+    <link rel="stylesheet" href="/HTML/User/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="user-info">
+            <div class="avatar-container">
+                <img id="user-avatar" src="" alt="用户头像">
+                <button id="change-avatar" class="edit-btn"><i class="fas fa-camera"></i></button>
+                <input type="file" id="avatar-input" accept="image/*" style="display: none;">
+            </div>
+            <div class="info-details">
+                <div class="info-item">
+                    <span class="info-label">昵称</span>
+                    <span id="user-nickname" class="info-value"></span>
+                    <button class="edit-btn" onclick="editNickname()"><i class="fas fa-edit"></i></button>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">简介</span>
+                    <span id="user-bio" class="info-value"></span>
+                    <button class="edit-btn" onclick="editBio()"><i class="fas fa-edit"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧稿件管理 -->
+        <div class="content-management">
+            <h2>稿件管理</h2>
+            <div class="video-grid" id="video-grid"></div>
+        </div>
+    </div>
+
+    <!-- 视频卡片模板 -->
+    <template id="video-card-template">
+        <div class="video-card">
+            <div class="video-thumbnail">
+                <img src="" alt="视频封面">
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+                <div class="video-stats">
+                    <span class="video-views"></span>
+                    <span class="video-time"></span>
+                </div>
+                <div class="video-actions">
+                    <button class="edit-video"><i class="fas fa-edit"></i></button>
+                    <button class="delete-video"><i class="fas fa-trash"></i></button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="/HTML/User/script.js"></script>
+</body>
+</html>

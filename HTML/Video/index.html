@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频播放 - GoMall视频</title>
+    <link rel="stylesheet" href="/HTML/Video/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 视频播放区域 -->
+        <div class="video-player-section">
+            <div class="video-player">
+                <video id="main-video" controls>
+                    <source src="" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+            </div>
+        </div>
+
+        <!-- 视频信息区域 -->
+        <div class="video-info-section">
+            <h1 class="video-title">视频标题</h1>
+            <div class="video-stats">
+                <span class="views">观看次数：1234次</span>
+                <span class="date">发布时间：2024-01-01</span>
+            </div>
+            <div class="author-info">
+                <img src="" alt="作者头像" class="author-avatar">
+                <div class="author-details">
+                    <h3 class="author-name">作者名称</h3>
+                </div>
+            </div>
+            <div class="video-description">
+                <p>视频描述内容...</p>
+            </div>
+        </div>
+
+        <!-- 评论区域 -->
+        <div class="comments-section">
+            <h2>评论 <span class="comment-count">(123)</span></h2>
+            <div class="comment-form">
+                <div class="input-container">
+                    <textarea placeholder="添加评论..."></textarea>
+                    <button class="submit-comment" title="发送">➤</button>
+                </div>
+            </div>
+            <div class="comments-list">
+                <!-- 评论项模板 -->
+                <div class="comment-item">
+                    <img src="" alt="评论者头像" class="commenter-avatar">
+                    <div class="comment-content">
+                        <div class="commenter-info">
+                            <span class="commenter-name">用户名称</span>
+                            <span class="comment-time">3天前</span>
+                        </div>
+                        <p class="comment-text">评论内容...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/HTML/Video/script.js"></script>
+</body>
+</html>

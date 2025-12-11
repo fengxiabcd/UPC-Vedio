@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上传视频 - GoMall视频</title>
+    <link rel="stylesheet" href="/HTML/Video/upload.css">
+</head>
+<body>
+    <div class="container upload-container">
+        <h1>上传视频</h1>
+        <form id="upload-form" class="upload-form">
+            <!-- 视频上传区域 -->
+            <div class="upload-section video-upload">
+                <div class="upload-area" id="video-drop-area">
+                    <input type="file" id="video-file" accept="video/*" hidden>
+                    <div class="upload-placeholder">
+                        <span class="icon">📁</span>
+                        <p>点击或拖拽视频文件到此处</p>
+                        <p class="sub-text">支持MP4、AVI等格式</p>
+                    </div>
+                    <div class="upload-preview" id="video-preview" hidden>
+                        <video id="preview-video" controls></video>
+                        <button type="button" class="remove-btn" id="remove-video">移除</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 封面图片上传区域 -->
+            <div class="upload-section thumbnail-upload">
+                <div class="upload-area" id="thumbnail-drop-area">
+                    <input type="file" id="thumbnail-file" accept="image/*" hidden>
+                    <div class="upload-placeholder">
+                        <span class="icon">🖼️</span>
+                        <p>上传视频封面</p>
+                        <p class="sub-text">建议尺寸 1920x1080</p>
+                    </div>
+                    <div class="upload-preview" id="thumbnail-preview" hidden>
+                        <img id="preview-image" alt="视频封面预览">
+                        <button type="button" class="remove-btn" id="remove-thumbnail">移除</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 视频信息输入区域 -->
+            <div class="upload-section video-info">
+                <div class="form-group">
+                    <label for="video-title">视频标题</label>
+                    <input type="text" id="video-title" name="title" required
+                           placeholder="请输入视频标题（2-50字）" maxlength="50">
+                </div>
+                
+                <div class="form-group">
+                    <label for="video-description">视频描述</label>
+                    <textarea id="video-description" name="description"
+                              placeholder="请输入视频描述（最多500字）" maxlength="500"></textarea>
+                </div>
+            </div>
+
+            <!-- 上传进度条 -->
+            <div class="upload-progress" hidden>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="progress-percentage">0</span>%
+                </div>
+            </div>
+
+            <!-- 上传按钮 -->
+            <div class="upload-actions">
+                <button type="button" class="cancel-btn">取消</button>
+                <button type="submit" class="submit-btn">开始上传</button>
+            </div>
+        </form>
+    </div>
+    <script src="/HTML/Video/upload.js"></script>
+</body>
+</html>

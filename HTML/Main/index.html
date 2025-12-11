@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频网站 - 主页</title>
+    <link rel="stylesheet" href="/HTML/Login/styles.css">
+    <link rel="stylesheet" href="/HTML/Main/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <nav class="top-nav">
+            <div class="nav-left">
+                <h1>UPC Video</h1>
+            </div>
+            <div class="nav-center">
+                <div class="search-bar">
+                    <input type="text" placeholder="搜索视频..." id="search-input">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="sort-container">
+                    <select id="sort-select" class="sort-dropdown">
+                        <option value="time">最新发布</option>
+                        <option value="memory">最多播放</option>
+                    </select>
+                </div>
+            </div>
+            <div class="nav-right">
+                <div class="user-avatar" id="user-avatar">
+                    <img src="" alt="用户头像" id="avatar-img">
+                </div>
+            </div>
+        </nav>
+
+        <main class="content">
+            <div class="video-grid" id="video-grid">
+                <!-- 视频卡片模板 -->
+            </div>
+            <div class="pagination">
+                <button id="prev-page" class="page-btn"><i class="fas fa-chevron-left"></i> 上一页</button>
+                <span id="current-page" class="page-number">第 1 页</span>
+                <button id="next-page" class="page-btn">下一页 <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </main>
+
+        <button class="upload-btn" id="upload-btn" title="上传视频">
+            <i class="fas fa-plus"></i>
+        </button>
+    </div>
+
+    <template id="video-card-template">
+        <div class="video-card">
+            <div class="video-thumbnail">
+                <img src="" alt="视频封面">
+            </div>
+            <div class="video-info">
+                <h3 class="video-title"></h3>
+                <div class="video-meta">
+                    <span class="video-author"></span>
+                    <div class="video-stats">
+                        <span class="video-views"></span>
+                        <span class="video-time"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="/HTML/Main/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+    "mthods": "GET/UPDATE/DELETE",
+    "choice": "
+}
+{
+    "title":"",
+    "description":"",
+    "status":"",
+    "author":""
+    "author_avatar":""
+    "views":""
+    "url":"",
+    "updated_at":"",
+    "comments":[]{
+        "author":"",
+        "author_avatar":"",
+        "text":""
+    }
+}
+{
+    "type":"Get/Commit",
+    "id":"",
+    "Commit":""
+}
+{
+    "status":"",
+}
+{
+    "title":"",
+    "description":"",
+}
